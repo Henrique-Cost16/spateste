@@ -1,0 +1,5 @@
+import { createFileRoute } from '@tanstack/react-router';
+import { CTA, FAQ, PageIntro, ServiceCards } from '@/components/site';
+import { pageHead } from '@/lib/site';
+export const Route = createFileRoute('/servicos')({ head: () => pageHead('Banho, tosa e cuidados', 'Conheça a proposta de serviços de banho, tosa e higiene animal do Spa Dourados PetShop, no Costa Azul, Salvador.'), component: Services });
+function Services() { return <><PageIntro eyebrow="CUIDADO EM CADA DETALHE" title="Bem-estar para o seu melhor amigo." text="Conheça nossos serviços e prepare uma solicitação de orçamento, sem compromisso de horário." /><section className="section container"><ServiceCards detailed /><div className="service-note"><h2>Um cuidado feito para cada pet.</h2><p>Consulte os procedimentos disponíveis e as necessidades do seu animal. Hidratação, tosa higiênica, corte de unhas e outros tratamentos poderão ser acrescentados após confirmação do estabelecimento.</p><p className="fine-print">Sem valores comerciais nesta proposta. Fotografias ilustrativas. Não são oferecidos serviços veterinários nesta demonstração.</p></div></section><FAQ /><CTA /></>; }
